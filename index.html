@@ -1,119 +1,168 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>أكاديمية المهندس محمد الأسد</title>
-
-<style>
-body{
-margin:0;
-font-family:Tahoma;
-background:#07111d;
-color:white;
-}
-
-header{
-background:#0d47a1;
-padding:20px;
-text-align:center;
-box-shadow:0 0 20px cyan;
-}
-
-header h1{
-margin:0;
-font-size:32px;
-}
-
-header p{
-color:#ddd;
-}
-
-.container{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-padding:20px;
-}
-
-.card{
-background:#10243d;
-border-radius:15px;
-padding:20px;
-transition:.4s;
-cursor:pointer;
-}
-
-.card:hover{
-transform:scale(1.05);
-box-shadow:0 0 20px cyan;
-}
-
-.card h2{
-color:#00e5ff;
-}
-
-footer{
-text-align:center;
-padding:20px;
-background:#000;
-margin-top:30px;
-}
-</style>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خارطة الخبرات الهندسية | م. محمد الأسد</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #f39c12;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #34495e);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5em;
+            color: var(--secondary-color);
+        }
+        header p {
+            margin: 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--secondary-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .card h2 {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 1.5em;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        .step {
+            margin-bottom: 15px;
+        }
+        .step-title {
+            font-weight: bold;
+            color: var(--primary-color);
+            display: block;
+        }
+        .step-desc {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 5px;
+            display: block;
+        }
+        .level-badge {
+            background-color: var(--secondary-color);
+            color: white;
+            font-size: 0.7em;
+            padding: 3px 8px;
+            border-radius: 12px;
+            margin-right: 10px;
+        }
+    </style>
 </head>
-
 <body>
 
-<header>
+    <header>
+        <h1>المهندس محمد الأسد</h1>
+        <p>الخارطة الشاملة للتأسيس والاحتراف في الأنظمة الكهربائية والتيار الخفيف</p>
+    </header>
 
-<h1>أكاديمية المهندس محمد الأسد</h1>
+    <div class="container">
+        <!-- قسم الكهرباء العامة -->
+        <div class="card">
+            <h2>الكهرباء العامة والتمديدات</h2>
+            <div class="step">
+                <span class="step-title">1. التأسيس (من الصفر) <span class="level-badge">مبتدئ</span></span>
+                <span class="step-desc">فهم القوانين الأساسية (أوم، كيرشوف)، التعرف على المكونات، أدوات القياس، ومبادئ السلامة المهنية.</span>
+            </div>
+            <div class="step">
+                <span class="step-title">2. التمديدات المنزلية <span class="level-badge">متوسط</span></span>
+                <span class="step-desc">قراءة المخططات، تسليك الإنارة والمآخذ، حساب مساحات المقاطع للأسلاك، وأنظمة التأريض.</span>
+            </div>
+            <div class="step">
+                <span class="step-title">3. التصميم والاحتراف <span class="level-badge">محترف</span></span>
+                <span class="step-desc">تصميم وتجميع لوحات التوزيع (الطبلونات)، موازنة الأحمال 3-Phase، واكتشاف وإصلاح الأعطال المعقدة.</span>
+            </div>
+        </div>
 
-<p>
-تعلم الكهرباء والطاقة الشمسية وكاميرات المراقبة من الصفر حتى الاحتراف
-</p>
+        <!-- قسم الطاقة الشمسية -->
+        <div class="card">
+            <h2>أنظمة الطاقة الشمسية</h2>
+            <div class="step">
+                <span class="step-title">1. المبادئ الأساسية <span class="level-badge">مبتدئ</span></span>
+                <span class="step-desc">أنواع الألواح الشمسية، أنواع البطاريات، وفهم الفرق بين أنظمة الأوف جريد والأون جريد.</span>
+            </div>
+            <div class="step">
+                <span class="step-title">2. حساب الأحمال <span class="level-badge">متوسط</span></span>
+                <span class="step-desc">حساب استهلاك المنزل، تحديد عدد الألواح، سعة البطاريات المطلوبة، وحجم الإنفيرتر المناسب.</span>
+            </div>
+            <div class="step">
+                <span class="step-title">3. التنصيب والبرمجة <span class="level-badge">محترف</span></span>
+                <span class="step-desc">التوصيل العملي (توالي/توازي)، برمجة الإنفيرتر، حماية النظام من الصواعق، والصيانة الدورية.</span>
+            </div>
+        </div>
 
-</header>
+        <!-- قسم كاميرات المراقبة -->
+        <div class="card">
+            <h2>أنظمة كاميرات المراقبة</h2>
+            <div class="step">
+                <span class="step-title">1. التعرف على الأنظمة <span class="level-badge">مبتدئ</span></span>
+                <span class="step-desc">الفرق بين كاميرات Analog و IP، وأنواع أجهزة التسجيل (DVR vs NVR).</span>
+            </div>
+            <div class="step">
+                <span class="step-title">2. التمديد والتركيب <span class="level-badge">متوسط</span></span>
+                <span class="step-desc">تأريض الكابلات (Coaxial & UTP)، تركيب الوصلات (BNC/RJ45)، وتوزيع الكاميرات لضمان أفضل تغطية.</span>
+            </div>
+            <div class="step">
+                <span class="step-title">3. الإعداد الشبكي والاحتراف <span class="level-badge">محترف</span></span>
+                <span class="step-desc">إعداد الشبكة، برمجة الـ IP Addresses، ربط النظام بالإنترنت لمشاهدته عبر الجوال، وحل مشاكل التشويش.</span>
+            </div>
+        </div>
 
-<div class="container">
-
-<div class="card">
-<h2>⚡ الكهرباء العامة</h2>
-<p>أكثر من 100 درس احترافي.</p>
-</div>
-
-<div class="card">
-<h2>☀️ الطاقة الشمسية</h2>
-<p>تصميم وتنفيذ وصيانة الأنظمة الشمسية.</p>
-</div>
-
-<div class="card">
-<h2>📷 كاميرات المراقبة</h2>
-<p>تعلم تركيب وبرمجة جميع الأنظمة.</p>
-</div>
-
-<div class="card">
-<h2>🧮 الحاسبات الكهربائية</h2>
-<p>حساب الكابلات والقواطع والألواح والبطاريات.</p>
-</div>
-
-<div class="card">
-<h2>📝 الاختبارات</h2>
-<p>اختبارات تفاعلية وشهادات.</p>
-</div>
-
-<div class="card">
-<h2>📚 المكتبة</h2>
-<p>كتب وملفات PDF وفيديوهات.</p>
-</div>
-
-</div>
-
-<footer>
-
-© 2026 المهندس محمد الأسد
-
-</footer>
+        <!-- قسم الستالايت -->
+        <div class="card">
+            <h2>تنصيب أنظمة الستالايت</h2>
+            <div class="step">
+                <span class="step-title">1. الأساسيات والتوجيه <span class="level-badge">مبتدئ</span></span>
+                <span class="step-desc">تجميع الطبق، فهم زوايا التوجيه، استخدام أجهزة ضبط الإشارة (Satlink).</span>
+            </div>
+            <div class="step">
+                <span class="step-title">2. الأنظمة المتعددة <span class="level-badge">متوسط</span></span>
+                <span class="step-desc">تركيب عدة لواقط (LNB) على طبق واحد، استخدام القسامات (DiSEqC)، وبرمجة الرسيفرات.</span>
+            </div>
+            <div class="step">
+                <span class="step-title">3. الأنظمة المركزية <span class="level-badge">محترف</span></span>
+                <span class="step-desc">تصميم وتنفيذ أنظمة الستالايت المركزية للعمارات والفنادق (Multiswitch)، وتضخيم الإشارة.</span>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>
